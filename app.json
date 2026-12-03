@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "WebSocket Inspector Repro",
+    "slug": "websocket-inspector-repro",
+    "scheme": "websocket-inspector-repro",
+    "version": "1.0.0",
+    "platforms": ["ios"],
+    "ios": {
+      "bundleIdentifier": "dev.repro.websocketinspector",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true }
+      }
+    },
+    "experiments": { "inlineModules": { "watchedDirectories": ["native"] } }
+  }
+}

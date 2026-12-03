@@ -1,0 +1,22 @@
+{
+  "name": "expo-ios-websocket-inspector-repro",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "server": "node server.cjs",
+    "ios": "expo run:ios"
+  },
+  "dependencies": {
+    "expo": "58.1.1",
+    "expo-dev-client": "58.0.22",
+    "react": "19.3.0",
+    "react-native": "0.88.1"
+  },
+  "devDependencies": {
+    "ws": "8.18.3"
+  },
+  "overrides": {
+    "expo-dev-launcher": "58.0.14"
+  }
+}
